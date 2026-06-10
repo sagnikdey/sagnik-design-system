@@ -6,14 +6,24 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "figma:connect:parse": "bash -c 'set -a && [ -f .env ] && source .env; set +a && figma connect parse'",
+    "figma:connect:publish": "bash -c 'set -a && [ -f .env ] && source .env; set +a && figma connect publish'",
+    "figma:connect:preview": "bash -c 'set -a && [ -f .env ] && source .env; set +a && figma connect preview'",
+    "figma:connect:create": "bash -c 'set -a && [ -f .env ] && source .env; set +a && figma connect create'"
   },
   "dependencies": {
+    "@tailwindcss/typography": "^0.5.20",
+    "autoprefixer": "^10.5.0",
+    "lucide-react": "^1.17.0",
+    "motion": "^12.40.0",
     "next": "16.2.7",
+    "postcss": "^8.5.15",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@figma/code-connect": "^1.4.8",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

@@ -1,0 +1,325 @@
+/* =============================================================================
+   DESIGN SYSTEM TOKENS
+   Source: Shipwright Figma (wnAzB29oHgmOCrDzRAoR1W) — 234 variables
+   Structure mirrors Figma exactly:
+     1. .Primitive  → primitives.css (color ramps + number scale)
+     2. .helper     → documentation colors
+     3. Color Mode  → semantic aliases into .Primitive via var()
+============================================================================= */
+
+@import './primitives.css';
+
+/* =============================================================================
+   .Primitive — Number scale
+============================================================================= */
+
+:root {
+  --number-2: 2px;
+  --number-4: 4px;
+  --number-6: 6px;
+  --number-8: 8px;
+  --number-10: 10px;
+  --number-12: 12px;
+  --number-14: 14px;
+  --number-16: 16px;
+  --number-24: 24px;
+  --number-32: 32px;
+  --number-40: 40px;
+  --number-48: 48px;
+  --number-56: 56px;
+  --number-64: 64px;
+  --number-72: 72px;
+  --number-80: 80px;
+  --number-88: 88px;
+  --number-96: 96px;
+  --number-104: 104px;
+}
+
+/* =============================================================================
+   .helper — documentation/internal colors
+============================================================================= */
+
+:root {
+  --helper-replace-me-main:  #7b61ff;
+  --helper-replace-me-light: #7b61ff33;
+  --helper-type-primary:     #324552;
+  --helper-type-secondary:   #32455233;
+}
+
+/* =============================================================================
+   Color Mode — Light (default)
+   Semantic aliases → .Primitive via var(). NO hardcoded hex values.
+============================================================================= */
+
+:root,
+[data-theme="ship"],
+[data-theme="ship-2"] {
+  /* Color/Brand/Primary */
+  --color-brand-primary-light: var(--color-blue-light-40);
+  --color-brand-primary-main:  var(--color-blue-light-50);
+  --color-brand-primary-dark:  var(--color-blue-light-60);
+
+  /* Color/Brand/Secondary */
+  --color-brand-secondary-light: var(--color-purple-light-40);
+  --color-brand-secondary-main:  var(--color-purple-light-50);
+  --color-brand-secondary-dark:  var(--color-purple-light-60);
+
+  /* Color/Interactive/Default */
+  --color-interactive-default-active:   var(--color-light-blue-light-50);
+  --color-interactive-default-hover:    var(--color-light-blue-light-40);
+  --color-interactive-default-pressed:  var(--color-light-blue-light-60);
+  --color-interactive-default-focused:  var(--color-light-blue-light-60);
+  --color-interactive-default-disabled: var(--color-base-light-40);
+
+  /* Color/Interactive/Confirmation */
+  --color-interactive-confirmation-active:   var(--color-green-light-50);
+  --color-interactive-confirmation-hover:    var(--color-green-light-40);
+  --color-interactive-confirmation-pressed:  var(--color-green-light-60);
+  --color-interactive-confirmation-focused:  var(--color-green-light-60);
+  --color-interactive-confirmation-disabled: var(--color-base-light-40);
+
+  /* Color/Interactive/Destructive */
+  --color-interactive-destructive-active:   var(--color-red-light-50);
+  --color-interactive-destructive-hover:    var(--color-red-light-40);
+  --color-interactive-destructive-pressed:  var(--color-red-light-60);
+  --color-interactive-destructive-focused:  var(--color-red-light-60);
+  --color-interactive-destructive-disabled: var(--color-base-light-40);
+
+  /* Color/Utility */
+  --color-utility-warning-light: var(--color-yellow-light-40);
+  --color-utility-warning-main:  var(--color-yellow-light-50);
+  --color-utility-warning-dark:  var(--color-yellow-light-60);
+
+  --color-utility-information-light: var(--color-light-blue-light-40);
+  --color-utility-information-main:  var(--color-light-blue-light-50);
+  --color-utility-information-dark:  var(--color-light-blue-light-60);
+
+  --color-utility-success-light: var(--color-green-light-40);
+  --color-utility-success-main:  var(--color-green-light-50);
+  --color-utility-success-dark:  var(--color-green-light-60);
+
+  --color-utility-error-light: var(--color-red-light-40);
+  --color-utility-error-main:  var(--color-red-light-50);
+  --color-utility-error-dark:  var(--color-red-light-60);
+
+  /* Color/Utility/Stroke */
+  --color-utility-stroke-primary:   var(--color-grey-light-30);
+  --color-utility-stroke-secondary: var(--color-grey-light-20);
+  --color-utility-stroke-tertiary:  var(--color-grey-light-10);
+
+  /* Color/Surface */
+  --color-surface-base:       var(--color-base-light-0);
+  --color-surface-base-plus-1: var(--color-grey-light-20);
+  --color-surface-base-plus-2: var(--color-grey-light-30);
+
+  /* Color/Type/Black */
+  --color-type-black-primary:   var(--color-base-light-90);
+  --color-type-black-secondary: var(--color-base-light-70);
+  --color-type-black-tertiary:  var(--color-base-light-50);
+  --color-type-black-disabled:  var(--color-base-light-40);
+
+  /* Color/Type/White */
+  --color-type-white-primary:   var(--color-base-dark-90);
+  --color-type-white-secondary: var(--color-base-dark-70);
+  --color-type-white-tertiary:  var(--color-base-dark-50);
+  --color-type-white-disabled:  var(--color-base-dark-40);
+
+  /* Color/Grey (semantic) */
+  --color-grey-light: var(--color-grey-light-10);
+  --color-grey-main:  var(--color-grey-light-30);
+  --color-grey-dark:  var(--color-grey-light-50);
+
+  /* Gap — aliases into Number scale */
+  --gap-xxs: var(--number-2);
+  --gap-xs:  var(--number-4);
+  --gap-sm:  var(--number-8);
+  --gap-md:  var(--number-12);
+  --gap-lg:  var(--number-16);
+  --gap-xl:  var(--number-24);
+  --gap-xxl: var(--number-32);
+
+  /* Radius — aliases into Number scale */
+  --radius-xxs:    var(--number-2);
+  --radius-xs:     var(--number-4);
+  --radius-sm:     var(--number-8);
+  --radius-md:     var(--number-12);
+  --radius-lg:     var(--number-16);
+  --radius-xl:     var(--number-24);
+  --radius-xxl:    var(--number-32);
+  --radius-circle: var(--number-104);
+
+  /* Semantic convenience aliases */
+  --color-content-primary:   var(--color-type-black-primary);
+  --color-content-secondary: var(--color-type-black-secondary);
+  --color-content-tertiary:  var(--color-type-black-tertiary);
+  --color-content-disabled:  var(--color-type-black-disabled);
+  --color-surface-line:      var(--color-utility-stroke-tertiary);
+  --color-surface-elevated:  var(--color-surface-base-plus-1);
+
+  /* Component — button */
+  --button-border-radius: var(--radius-circle);
+  --button-height-md: 48px;
+  --button-height-sm: 32px;
+  --button-padding-x-md: var(--gap-xl);
+  --button-padding-y-md: var(--gap-lg);
+  --button-padding-x-sm: var(--gap-lg);
+  --button-padding-y-sm: var(--gap-sm);
+  --button-outline-ghost-hover-bg: rgba(33, 85, 149, 0.1);
+  --button-focus-ring-width: 2px;
+  --button-focus-ring-offset: 4px;
+  --button-focus-ring-color: var(--color-interactive-default-focused);
+
+  /* Font stacks */
+  --font-inter: 'Inter', sans-serif;
+  --font-source-sans: 'Source Sans Pro', sans-serif;
+  --font-sf-pro: 'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* type set — Figma typescale (4092:12768), Inter */
+  --type-set-display-size: 160px;
+  --type-set-display-line-height: 1;
+  --type-set-display-letter-spacing: -2px;
+
+  --type-set-h1-size: 89.76px;
+  --type-set-h1-line-height: 112px;
+  --type-set-h1-letter-spacing: -1.5px;
+
+  --type-set-h2-size: 67.34px;
+  --type-set-h2-line-height: 72px;
+  --type-set-h2-letter-spacing: -0.5px;
+
+  --type-set-h3-size: 50.52px;
+  --type-set-h3-line-height: 56px;
+  --type-set-h3-letter-spacing: 0px;
+
+  --type-set-h4-size: 37.9px;
+  --type-set-h4-line-height: 40px;
+  --type-set-h4-letter-spacing: 0.25px;
+
+  --type-set-h5-size: 28.43px;
+  --type-set-h5-line-height: 32px;
+  --type-set-h5-letter-spacing: -0.18px;
+
+  --type-set-h6-size: 21.33px;
+  --type-set-h6-line-height: 24px;
+  --type-set-h6-letter-spacing: 0px;
+
+  --type-set-paragraph1-size: 16px;
+  --type-set-paragraph1-line-height: 24px;
+  --type-set-paragraph1-letter-spacing: 0.5px;
+
+  --type-set-paragraph2-size: 12px;
+  --type-set-paragraph2-line-height: 16px;
+  --type-set-paragraph2-letter-spacing: 0px;
+
+  --type-set-subtitle1-size: 16px;
+  --type-set-subtitle1-line-height: 24px;
+  --type-set-subtitle1-letter-spacing: 0.5px;
+
+  --type-set-subtitle2-size: 12px;
+  --type-set-subtitle2-line-height: 24px;
+  --type-set-subtitle2-letter-spacing: 0.1px;
+
+  --type-set-caption-size: 12px;
+  --type-set-caption-line-height: 16px;
+  --type-set-caption-letter-spacing: 0.4px;
+
+  --type-set-overline-size: 12px;
+  --type-set-overline-line-height: 16px;
+  --type-set-overline-letter-spacing: 1.5px;
+
+  /* type set/button/700 */
+  --type-set-button-label-size: 12px;
+  --type-set-button-label-line-height: 16px;
+  --type-set-button-label-letter-spacing: 1.25px;
+}
+
+/* =============================================================================
+   Color Mode — Dark
+   Same structure, pointing to dark-side primitives.
+============================================================================= */
+
+.dark,
+[data-mode="dark"] {
+  /* Color/Brand/Primary */
+  --color-brand-primary-light: var(--color-blue-dark-60);
+  --color-brand-primary-main:  var(--color-blue-dark-50);
+  --color-brand-primary-dark:  var(--color-blue-dark-40);
+
+  /* Color/Brand/Secondary */
+  --color-brand-secondary-light: var(--color-purple-dark-60);
+  --color-brand-secondary-main:  var(--color-purple-dark-50);
+  --color-brand-secondary-dark:  var(--color-purple-dark-40);
+
+  /* Color/Interactive/Default */
+  --color-interactive-default-active:   var(--color-light-blue-dark-50);
+  --color-interactive-default-hover:    var(--color-light-blue-dark-60);
+  --color-interactive-default-pressed:  var(--color-light-blue-dark-40);
+  --color-interactive-default-focused:  var(--color-light-blue-dark-40);
+  --color-interactive-default-disabled: var(--color-base-light-40);
+
+  /* Color/Interactive/Confirmation */
+  --color-interactive-confirmation-active:   var(--color-green-dark-50);
+  --color-interactive-confirmation-hover:    var(--color-green-dark-60);
+  --color-interactive-confirmation-pressed:  var(--color-green-dark-40);
+  --color-interactive-confirmation-focused:  var(--color-green-dark-40);
+  --color-interactive-confirmation-disabled: var(--color-base-light-40);
+
+  /* Color/Interactive/Destructive */
+  --color-interactive-destructive-active:   var(--color-red-dark-50);
+  --color-interactive-destructive-hover:    var(--color-red-dark-60);
+  --color-interactive-destructive-pressed:  var(--color-red-dark-40);
+  --color-interactive-destructive-focused:  var(--color-red-dark-40);
+  --color-interactive-destructive-disabled: var(--color-base-light-40);
+
+  /* Color/Utility */
+  --color-utility-warning-light: var(--color-yellow-dark-60);
+  --color-utility-warning-main:  var(--color-yellow-dark-50);
+  --color-utility-warning-dark:  var(--color-yellow-dark-40);
+
+  --color-utility-information-light: var(--color-light-blue-dark-60);
+  --color-utility-information-main:  var(--color-light-blue-dark-50);
+  --color-utility-information-dark:  var(--color-light-blue-dark-40);
+
+  --color-utility-success-light: var(--color-green-dark-60);
+  --color-utility-success-main:  var(--color-green-dark-50);
+  --color-utility-success-dark:  var(--color-green-dark-40);
+
+  --color-utility-error-light: var(--color-red-dark-60);
+  --color-utility-error-main:  var(--color-red-dark-50);
+  --color-utility-error-dark:  var(--color-red-dark-40);
+
+  /* Color/Utility/Stroke */
+  --color-utility-stroke-primary:   var(--color-grey-dark-30);
+  --color-utility-stroke-secondary: var(--color-grey-dark-50);
+  --color-utility-stroke-tertiary:  var(--color-grey-dark-70);
+
+  /* Color/Surface */
+  --color-surface-base:       var(--color-grey-dark-10);
+  --color-surface-base-plus-1: var(--color-grey-dark-30);
+  --color-surface-base-plus-2: var(--color-grey-dark-50);
+
+  /* Color/Type/Black */
+  --color-type-black-primary:   var(--color-base-dark-90);
+  --color-type-black-secondary: var(--color-base-dark-70);
+  --color-type-black-tertiary:  var(--color-base-dark-50);
+  --color-type-black-disabled:  var(--color-base-dark-40);
+
+  /* Color/Type/White */
+  --color-type-white-primary:   var(--color-base-light-90);
+  --color-type-white-secondary: var(--color-base-light-70);
+  --color-type-white-tertiary:  var(--color-base-light-50);
+  --color-type-white-disabled:  var(--color-base-light-40);
+
+  /* Color/Grey (semantic) */
+  --color-grey-light: var(--color-grey-dark-90);
+  --color-grey-main:  var(--color-grey-dark-70);
+  --color-grey-dark:  var(--color-grey-dark-50);
+}
+
+/* =============================================================================
+   ship-2 — reserved theme slot (mirrors ship until Figma defines overrides)
+============================================================================= */
+
+[data-theme="ship-2"] {
+  /* no overrides yet */
+}

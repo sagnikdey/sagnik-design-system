@@ -1,0 +1,7 @@
+{
+  "codeConnect": {
+    "include": ["src/design-system/primitives/**/*.figma.ts", "src/design-system/primitives/**/*.figma.tsx"],
+    "label": "React",
+    "language": "jsx"
+  }
+}

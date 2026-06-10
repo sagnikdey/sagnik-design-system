@@ -18,8 +18,11 @@
         "name": "next"
       }
     ],
+    "types": ["@figma/code-connect/figma-types"],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@/design-system": ["./src/design-system/index.ts"],
+      "@/design-system/*": ["./src/design-system/*"]
     }
   },
   "include": [

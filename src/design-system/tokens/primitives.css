@@ -1,0 +1,199 @@
+/* =============================================================================
+   .Primitive — Color ramps
+   Source: Shipwright Figma (wnAzB29oHgmOCrDzRAoR1W) — .Primitive collection
+   These are raw hex values that never change between modes.
+============================================================================= */
+
+/* --- Color/Base --- */
+
+:root {
+  --color-base-light-0:  #ffffff;
+  --color-base-light-10: #1a1a1a1a;
+  --color-base-light-20: #1a1a1a33;
+  --color-base-light-30: #1a1a1a4d;
+  --color-base-light-40: #1a1a1a66;
+  --color-base-light-50: #1a1a1a80;
+  --color-base-light-60: #1a1a1a99;
+  --color-base-light-70: #1a1a1ab2;
+  --color-base-light-80: #1a1a1acc;
+  --color-base-light-90: #1a1a1a;
+
+  --color-base-dark-0:  #1a1a1a;
+  --color-base-dark-10: #ffffff1a;
+  --color-base-dark-20: #ffffff33;
+  --color-base-dark-30: #ffffff4d;
+  --color-base-dark-40: #ffffff66;
+  --color-base-dark-50: #ffffff80;
+  --color-base-dark-60: #ffffff99;
+  --color-base-dark-70: #ffffffb2;
+  --color-base-dark-80: #ffffffcc;
+  --color-base-dark-90: #ffffff;
+}
+
+/* --- Color/Blue --- */
+
+:root {
+  --color-blue-light-10: #e6ecf3;
+  --color-blue-light-20: #c8d5e5;
+  --color-blue-light-30: #90aaca;
+  --color-blue-light-40: #5980b0;
+  --color-blue-light-50: #215595;
+  --color-blue-light-60: #043979;
+  --color-blue-light-70: #032b5b;
+  --color-blue-light-80: #021c3c;
+  --color-blue-light-90: #010e1e;
+
+  --color-blue-dark-10: #01060e;
+  --color-blue-dark-20: #010e1e;
+  --color-blue-dark-30: #021c3c;
+  --color-blue-dark-40: #032b5b;
+  --color-blue-dark-50: #043979;
+  --color-blue-dark-60: #215595;
+  --color-blue-dark-70: #215595;
+  --color-blue-dark-80: #90aaca;
+  --color-blue-dark-90: #c8d5e5;
+}
+
+/* --- Color/Light Blue --- */
+
+:root {
+  --color-light-blue-light-10: #e7f1fe;
+  --color-light-blue-light-20: #c9e0fd;
+  --color-light-blue-light-30: #94c2fc;
+  --color-light-blue-light-40: #5ea3fa;
+  --color-light-blue-light-50: #2884f9;
+  --color-light-blue-light-60: #0c68dc;
+  --color-light-blue-light-70: #094ea5;
+  --color-light-blue-light-80: #06346e;
+  --color-light-blue-light-90: #031a37;
+
+  --color-light-blue-dark-10: #010c19;
+  --color-light-blue-dark-20: #031a37;
+  --color-light-blue-dark-30: #06346e;
+  --color-light-blue-dark-40: #094ea5;
+  --color-light-blue-dark-50: #0c68dc;
+  --color-light-blue-dark-60: #2884f9;
+  --color-light-blue-dark-70: #5ea3fa;
+  --color-light-blue-dark-80: #94c2fc;
+  --color-light-blue-dark-90: #c9e0fd;
+}
+
+/* --- Color/Green --- */
+
+:root {
+  --color-green-light-10: #ecf9ef;
+  --color-green-light-20: #d6f2da;
+  --color-green-light-30: #ace6b6;
+  --color-green-light-40: #83d991;
+  --color-green-light-50: #5acc6c;
+  --color-green-light-60: #3db050;
+  --color-green-light-70: #2e843c;
+  --color-green-light-80: #1f5828;
+  --color-green-light-90: #0f2c14;
+
+  --color-green-dark-10: #071409;
+  --color-green-dark-20: #0f2c14;
+  --color-green-dark-30: #1f5828;
+  --color-green-dark-40: #2e843c;
+  --color-green-dark-50: #3db050;
+  --color-green-dark-60: #5acc6c;
+  --color-green-dark-70: #83d991;
+  --color-green-dark-80: #ace6b6;
+  --color-green-dark-90: #d6f2da;
+}
+
+/* --- Color/Red --- */
+
+:root {
+  --color-red-light-10: #fce9e9;
+  --color-red-light-20: #f8cecd;
+  --color-red-light-30: #f29c9c;
+  --color-red-light-40: #eb6b6a;
+  --color-red-light-50: #e43a39;
+  --color-red-light-60: #c81d1c;
+  --color-red-light-70: #961615;
+  --color-red-light-80: #640f0e;
+  --color-red-light-90: #320707;
+
+  --color-red-dark-10: #170303;
+  --color-red-dark-20: #320707;
+  --color-red-dark-30: #640f0e;
+  --color-red-dark-40: #961615;
+  --color-red-dark-50: #c81d1c;
+  --color-red-dark-60: #e43a39;
+  --color-red-dark-70: #eb6b6a;
+  --color-red-dark-80: #f29c9c;
+  --color-red-dark-90: #f8cecd;
+}
+
+/* --- Color/Yellow --- */
+
+:root {
+  --color-yellow-light-10: #fdf8e6;
+  --color-yellow-light-20: #fbf0c6;
+  --color-yellow-light-30: #f7e18e;
+  --color-yellow-light-40: #f4d255;
+  --color-yellow-light-50: #f0c31d;
+  --color-yellow-light-60: #d3a600;
+  --color-yellow-light-70: #9f7d00;
+  --color-yellow-light-80: #6a5300;
+  --color-yellow-light-90: #352a00;
+
+  --color-yellow-dark-10: #181300;
+  --color-yellow-dark-20: #352a00;
+  --color-yellow-dark-30: #6a5300;
+  --color-yellow-dark-40: #9f7d00;
+  --color-yellow-dark-50: #d3a600;
+  --color-yellow-dark-60: #f0c31d;
+  --color-yellow-dark-70: #f4d255;
+  --color-yellow-dark-80: #f7e18e;
+  --color-yellow-dark-90: #fbf0c6;
+}
+
+/* --- Color/Purple --- */
+
+:root {
+  --color-purple-light-10: #f2ebfa;
+  --color-purple-light-20: #e1d3f4;
+  --color-purple-light-30: #c3a7e8;
+  --color-purple-light-40: #a57add;
+  --color-purple-light-50: #874ed2;
+  --color-purple-light-60: #6b32b5;
+  --color-purple-light-70: #502588;
+  --color-purple-light-80: #35195b;
+  --color-purple-light-90: #1b0c2d;
+
+  --color-purple-dark-10: #0c0614;
+  --color-purple-dark-20: #1b0c2d;
+  --color-purple-dark-30: #35195b;
+  --color-purple-dark-40: #502588;
+  --color-purple-dark-50: #6b32b5;
+  --color-purple-dark-60: #874ed2;
+  --color-purple-dark-70: #a57add;
+  --color-purple-dark-80: #c3a7e8;
+  --color-purple-dark-90: #e1d3f4;
+}
+
+/* --- Color/Grey --- */
+
+:root {
+  --color-grey-light-10: #ebeced;
+  --color-grey-light-20: #d3d4d6;
+  --color-grey-light-30: #a8aaad;
+  --color-grey-light-40: #7c7f84;
+  --color-grey-light-50: #51555c;
+  --color-grey-light-60: #34383f;
+  --color-grey-light-70: #272a2f;
+  --color-grey-light-80: #1a1c20;
+  --color-grey-light-90: #0d0e10;
+
+  --color-grey-dark-10: #060607;
+  --color-grey-dark-20: #0d0e10;
+  --color-grey-dark-30: #1a1c20;
+  --color-grey-dark-40: #272a2f;
+  --color-grey-dark-50: #34383f;
+  --color-grey-dark-60: #51555c;
+  --color-grey-dark-70: #7c7f84;
+  --color-grey-dark-80: #a8aaad;
+  --color-grey-dark-90: #d3d4d6;
+}
